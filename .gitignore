@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.obj
+_medo_*
+.medo_bridge/
