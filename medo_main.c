@@ -141,6 +141,7 @@ static int build_native_exe(const char *src, const char *out_exe) {
         "D:\\MedoLangs\\shim\\medo_interop.c "
         "D:\\MedoLangs\\shim\\medo_bridge.c "
         "D:\\MedoLangs\\shim\\medo_os.c "
+        "D:\\MedoLangs\\shim\\medo_stdlib.c "
         "D:\\MedoLangs\\medo\\medo_types.c "
         "D:\\MedoLangs\\medo\\medo_lexer.c "
         "D:\\MedoLangs\\medo\\medo_parser.c "
